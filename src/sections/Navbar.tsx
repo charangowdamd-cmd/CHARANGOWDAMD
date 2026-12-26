@@ -24,7 +24,7 @@ export function Navbar({ onNavigate, magneticEnabled }: NavbarProps) {
           </a>
         </Magnetic>
 
-        <nav aria-label="Primary navigation" className="flex items-center gap-5 md:gap-8 overflow-x-auto">
+        <nav aria-label="Primary navigation" className="flex items-center gap-5 md:gap-8 overflow-x-auto overflow-y-hidden md:overflow-visible">
           {NAV_ITEMS.map((item) => (
             <Magnetic key={item.id} enabled={magneticEnabled} strength={6}>
               <a
